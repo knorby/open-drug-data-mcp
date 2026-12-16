@@ -45,8 +45,7 @@ const SEARCH_ADAPTERS: readonly SourceAdapter[] = [
 
 /** The registry to use, or the configuration error that prevents building one. */
 export type RegistryResolution =
-  | { ok: true; registry: Registry }
-  | { ok: false; error: string };
+  { ok: true; registry: Registry } | { ok: false; error: string };
 
 /**
  * Resolves the registry for a search call.

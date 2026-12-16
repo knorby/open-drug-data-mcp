@@ -175,11 +175,7 @@ export interface IdentityDeps {
 
 /** The two-pass chain's source steps. */
 export type ChainStepId =
-  | "openfda"
-  | "cosing"
-  | "nlm"
-  | "drugcentral"
-  | "pubchem";
+  "openfda" | "cosing" | "nlm" | "drugcentral" | "pubchem";
 
 /** Candidate options kept per call unless the caller asks for fewer. */
 const DEFAULT_MAX_CANDIDATES = 10;

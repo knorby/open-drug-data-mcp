@@ -1,7 +1,7 @@
 {
   "name": "@knorby/open-drug-data-mcp",
   "mcpName": "io.github.knorby/open-drug-data-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A local MCP server for unified open drug, supplement, and cosmetic ingredient research over openFDA, CosIng, NLM, DrugCentral, DSLD, and INKEEDecoder.",
   "license": "Apache-2.0",
   "repository": {

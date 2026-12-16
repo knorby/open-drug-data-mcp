@@ -901,8 +901,7 @@ function renderMarkdown(
 
 /** The resolver to use, or the configuration error that prevents building one. */
 export type ResolverResolution =
-  | { ok: true; resolver: IdentityResolver }
-  | { ok: false; error: string };
+  { ok: true; resolver: IdentityResolver } | { ok: false; error: string };
 
 /**
  * Resolves the identity engine for a call.
