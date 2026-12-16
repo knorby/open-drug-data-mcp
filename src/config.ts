@@ -132,8 +132,7 @@ const EnvSchema = z.object({
 export type Config = z.infer<typeof EnvSchema>;
 
 export type ConfigResult =
-  | { ok: true; config: Config }
-  | { ok: false; error: string };
+  { ok: true; config: Config } | { ok: false; error: string };
 
 let cached: ConfigResult | undefined;
 

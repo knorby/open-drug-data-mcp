@@ -54,7 +54,7 @@ describe("release workflow registry contract", () => {
   });
 
   it("uses a pinned, verified publisher and verifies the published record", () => {
-    expect(registryJob).toContain("MCP_PUBLISHER_VERSION: v1.8.9");
+    expect(registryJob).toContain("MCP_PUBLISHER_VERSION: v1.8.34");
     expect(registryJob).not.toContain("releases/latest");
     expect(registryJob).toContain("cosign verify-blob");
     expect(registryJob.indexOf("./mcp-publisher validate")).toBeLessThan(
